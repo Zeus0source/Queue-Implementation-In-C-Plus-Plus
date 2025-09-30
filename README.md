@@ -22,7 +22,32 @@ Due to its FIFO nature, queue is a widely utilised data structure in a variety o
  # Implemnetaion:
 
  This concept was demonstrated using a singke code that shows queuing, dequeuing and enqueuing in C++
+ 
+# Algorithms:
 
+Algorithm: Implement Queue using Array
+
+1. Start
+2. Define a class `Queue` with:
+     An integer array `arr[SIZE]`.
+     Two integer variables `front` and `rear` initialized to `-1`.
+     Functions: `enqueue()`, `dequeue()`, and `display()`.
+3. Enqueue operation (`enqueue(value)`)
+   1. If `rear == SIZE - 1`, display *"Queue Overflow!"* and return.
+   2. If `front == -1`, set `front = 0`.
+   3. Increment `rear` and insert the value into `arr[rear]`.
+   4. Display confirmation message.
+4. Dequeue operation (`dequeue()`)
+   1. If `front == -1` OR `front > rear`, display *"Queue Underflow!"* and return.
+   2. Display the element `arr[front]` being removed.
+   3. Increment `front`.
+5. Display operation (`display()`)
+   1. If `front == -1` OR `front > rear`, display *"Queue is empty"*.
+   2. Otherwise, print all elements from `arr[front]` to `arr[rear]`.
+6. In `main()`
+   1. Create an object `q` of class `Queue`.
+   2. Perform enqueue, dequeue, and display operations to test queue behavior.
+7. End
  # Conclusion:
  Through the above code the concept of queuing and its applications was seen in C++.
  
